@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+#card{
+    border-radius: 10px;
+    height: 400px;
+    width: 300px;
+    background-color: #fff;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+#card:hover {
+  transform: scale(1.03);
+}
+
+#card img {
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+#card h1{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 10px 0;
+    color: #222;
+}
+
+#card h5{
+    font-size: 25px;
+    color: red;
+    margin: 20px;
+    transition: color 0.3s ease;
+}
+
+#card button{
+    background-color: #12a3fd;
+    color: #fff;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    box-shadow: 0 5px 10px rgba(18, 163, 253, 0.4);
+}
+
+#card button:hover {
+  background-color: #0b7bdc;
+  transform: scale(1.05);
+}
+
+#card button.following {
+  background-color: #ff4d4d;
+  box-shadow: 0 5px 10px rgba(255, 77, 77, 0.4);
+}
+
+#card button.following:hover {
+  background-color: #e03e3e;
+}
